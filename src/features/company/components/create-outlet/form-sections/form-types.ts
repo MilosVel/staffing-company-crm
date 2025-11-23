@@ -1,0 +1,25 @@
+export type CreateOutletFormValues = {
+  create_new_company: boolean;
+  company_id: string;
+  company_name: string;
+  company_logo: null;
+  outlet_name: string;
+  address: string;
+  email: string;
+  type: string;
+  status: string;
+  phone_number: string;
+  week_start_day: string;
+  radius: string;
+  use_default_values_minimum_duration: boolean;
+  use_default_values_maximum_duration: boolean;
+  minimum_shift_hours: string;
+  minimum_shift_minutes: string;
+  maximum_shift_hours: string;
+  maximum_shift_minutes: string;
+  break_type: string;
+  break_duration_in_minutes: string;
+  hours: string;
+  minutes: string;
+  invoice_day: string;
+};
